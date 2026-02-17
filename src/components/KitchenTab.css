@@ -1,0 +1,451 @@
+.kitchen-tab {
+  padding-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.kitchen-loading {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+}
+
+/* Reminder Banner */
+.reminder-banner {
+  background: #fff8e1;
+  border: 1px solid #ffc107;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 0.9rem;
+  color: #856404;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.reminder-week {
+  font-size: 0.8rem;
+  color: #a07800;
+  font-weight: 400;
+}
+
+/* Main Kitchen Card */
+.kitchen-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.kitchen-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.kitchen-card-header h3 {
+  margin: 0 0 4px 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.due-date {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.due-date.overdue {
+  color: #e53935;
+  font-weight: 600;
+}
+
+/* Right side of header: badge + settings */
+.card-header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.assigned-badge {
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.settings-btn {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 6px;
+  transition: background 0.15s;
+  line-height: 1;
+  opacity: 0.7;
+}
+
+.settings-btn:hover {
+  background: #f0f0f0;
+  opacity: 1;
+}
+
+/* Progress Bar */
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.progress-bar-track {
+  flex: 1;
+  height: 7px;
+  background: #eee;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: #4CAF50;
+  border-radius: 99px;
+  transition: width 0.3s ease;
+}
+
+.progress-label {
+  font-size: 0.78rem;
+  color: #888;
+  white-space: nowrap;
+  flex-shrink: 0;
+  min-width: 42px;
+  text-align: right;
+}
+
+/* Tasks List */
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  transition: background 0.15s;
+  user-select: none;
+}
+
+.task-item.interactive {
+  cursor: pointer;
+}
+
+.task-item.interactive:hover {
+  background: #f0f0f0;
+}
+
+.task-item.interactive:active {
+  background: #e8f5e9;
+  transform: scale(0.99);
+}
+
+.task-item.done {
+  background: #f1f8f1;
+}
+
+.task-check {
+  font-size: 1rem;
+  color: #ccc;
+  width: 20px;
+  text-align: center;
+  flex-shrink: 0;
+  transition: color 0.2s;
+}
+
+.task-item.done .task-check {
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+.task-label {
+  font-size: 0.95rem;
+  color: #444;
+  transition: all 0.2s;
+}
+
+.task-item.done .task-label {
+  color: #888;
+  text-decoration: line-through;
+}
+
+/* Hint text */
+.tasks-hint {
+  text-align: center;
+  font-size: 0.82rem;
+  color: #aaa;
+  margin: 0 0 10px 0;
+}
+
+/* Status / CTA */
+.mark-done-btn {
+  width: 100%;
+  padding: 14px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.mark-done-btn:hover:not(:disabled) {
+  background: #45a049;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(76, 175, 80, 0.3);
+}
+
+.mark-done-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.done-status {
+  padding: 14px;
+  background: #e8f5e9;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #2e7d32;
+  text-align: center;
+}
+
+.waiting-status {
+  padding: 14px;
+  background: #fff8e1;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #856404;
+  text-align: center;
+}
+
+/* History Card */
+.history-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.history-card h4 {
+  margin: 0 0 16px 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.history-week-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.history-week-row:last-child {
+  border-bottom: none;
+}
+
+.history-week-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dot-done {
+  background: #4CAF50;
+}
+
+.dot-missed {
+  background: #ff5252;
+}
+
+.history-week-range {
+  margin: 0 0 2px 0;
+  font-size: 0.88rem;
+  color: #333;
+  font-weight: 500;
+}
+
+.history-week-assigned {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #aaa;
+}
+
+.history-week-right {
+  flex-shrink: 0;
+}
+
+.history-done-by {
+  font-size: 0.85rem;
+  color: #4CAF50;
+  font-weight: 600;
+}
+
+.history-missed {
+  font-size: 0.85rem;
+  color: #ff5252;
+  font-weight: 600;
+}
+
+/* Reminder Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 360px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.modal-content h3 {
+  margin: 0 0 6px 0;
+  color: #333;
+}
+
+.modal-subtitle {
+  font-size: 0.85rem;
+  color: #888;
+  margin: 0 0 24px 0;
+}
+
+.days-selector {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.day-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid #e0e0e0;
+  background: white;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.day-btn:hover {
+  border-color: #4CAF50;
+  color: #4CAF50;
+}
+
+.day-btn.selected {
+  background: #4CAF50;
+  border-color: #4CAF50;
+  color: white;
+}
+
+.days-label {
+  text-align: center;
+  font-size: 0.88rem;
+  color: #666;
+  margin: 0 0 24px 0;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.modal-actions button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.95rem;
+}
+
+.submit-btn {
+  background: #4CAF50;
+  color: white;
+}
+
+.submit-btn:hover {
+  background: #45a049;
+}
+
+.cancel-btn {
+  background: #f5f5f5;
+  color: #666;
+}
+
+.cancel-btn:hover {
+  background: #e0e0e0;
+}
+
+.remove-reminder-btn {
+  width: 100%;
+  padding: 10px;
+  background: none;
+  border: none;
+  color: #ff5252;
+  font-size: 0.88rem;
+  cursor: pointer;
+  text-align: center;
+}
+
+.remove-reminder-btn:hover {
+  text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .kitchen-card {
+    padding: 16px;
+  }
+
+  .kitchen-card-header {
+    align-items: flex-start;
+  }
+}

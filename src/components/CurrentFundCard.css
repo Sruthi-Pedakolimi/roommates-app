@@ -1,0 +1,266 @@
+.current-fund-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.fund-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.fund-header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.fund-amount {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #4CAF50;
+}
+
+.fund-meta {
+  margin: 0 0 20px 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Balance Section */
+.balance-section {
+  margin-bottom: 24px;
+}
+
+.balance-bar-container {
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.balance-bar-used {
+  height: 100%;
+  background: linear-gradient(90deg, #4CAF50, #66BB6A);
+  transition: width 0.3s ease;
+}
+
+.balance-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.balance-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  background: #f5f5f5;
+  border-radius: 8px;
+}
+
+.balance-item.highlight {
+  background: #e8f5e9;
+}
+
+.balance-item .label {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.balance-item .value {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.balance-item .value.remaining {
+  color: #4CAF50;
+}
+
+/* User Breakdown */
+.user-breakdown {
+  margin-bottom: 24px;
+}
+
+.user-breakdown h4 {
+  margin: 0 0 12px 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.user-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.user-row:last-child {
+  border-bottom: none;
+}
+
+.username {
+  font-weight: 500;
+  color: #333;
+}
+
+.usage-details {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* History Section with Scroll */
+.history-section {
+  margin-bottom: 20px;
+}
+
+.history-section h4 {
+  margin: 0 0 12px 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.history-scroll {
+  max-height: 150px;
+  overflow-y: auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 8px;
+  background: #fafafa;
+}
+
+/* Custom scrollbar styling for webkit browsers */
+.history-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.history-scroll::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.history-scroll::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.history-scroll::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+.history-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background: white;
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+.history-row:last-child {
+  margin-bottom: 0;
+}
+
+.history-user {
+  font-weight: 500;
+  color: #333;
+  flex: 1;
+}
+
+.history-details {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0 12px;
+}
+
+.history-time {
+  font-size: 0.85rem;
+  color: #999;
+  white-space: nowrap;
+}
+
+/* Action Buttons */
+.card-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.log-usage-btn,
+.close-fund-btn {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.log-usage-btn {
+  background: #4CAF50;
+  color: white;
+}
+
+.log-usage-btn:hover:not(.disabled) {
+  background: #45a049;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(76, 175, 80, 0.3);
+}
+
+.log-usage-btn.disabled {
+  background: #ccc;
+  color: #888;
+  cursor: not-allowed;
+}
+
+.close-fund-btn {
+  background: #ff5252;
+  color: white;
+}
+
+.close-fund-btn:hover:not(.disabled) {
+  background: #e04848;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(255, 82, 82, 0.3);
+}
+
+.close-fund-btn.disabled {
+  background: #ffb3b3;
+  color: #999;
+  cursor: not-allowed;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .current-fund-card {
+    padding: 16px;
+  }
+
+  .fund-header h3 {
+    font-size: 1.1rem;
+  }
+
+  .fund-amount {
+    font-size: 1.2rem;
+  }
+
+  .balance-item .value {
+    font-size: 1.1rem;
+  }
+
+  .card-actions {
+    flex-direction: column;
+  }
+}
